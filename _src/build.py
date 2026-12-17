@@ -113,6 +113,15 @@ def detection(ici, langues):
 </script>"""
 
 
+def faq_donnees(t):
+    """Questions fréquentes en données structurées, à partir du bloc « questions » du fichier de langue."""
+    q = t["questions"]
+    faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q[k], "acceptedAnswer": {"@type": "Answer", "text": q[k + "_reponse"]}}
+        for k in q if k + "_reponse" in q]}
+    return '<script type="application/ld+json">\n' + json.dumps(faq, ensure_ascii=False, indent=2) + "\n</script>"
+
+
 def page(code, langues, gabarit, bandeau):
     t = langues[code]
     autres = [c for c in langues if c != code]
@@ -129,8 +138,9 @@ def page(code, langues, gabarit, bandeau):
         f'title="{html.escape(langues[c]["_langue"]["titre_bouton"])}">{langues[c]["_langue"]["code_bouton"]}</a>'
         for c in autres)
     v["detection"] = detection(code, langues)
+    v["faq_donnees"] = faq_donnees(t)
     v["bandeau_cookies"] = remplir(bandeau, v)
-    for cle in ("alternates", "og_locales", "selecteur", "detection", "bandeau_cookies"):
+    for cle in ("alternates", "og_locales", "selecteur", "detection", "bandeau_cookies", "faq_donnees"):
         gabarit = gabarit.replace("{{" + cle + "}}", "{{brut:" + cle + "}}")
     return remplir(gabarit, v)
 
