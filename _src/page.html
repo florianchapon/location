@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" data-hl="{{lang}}" data-carte="{{script.titre_carte}}" data-sur="{{script.sur}}">
+<head>
+<meta charset="utf-8">
+{{detection}}
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{meta.titre}}</title>
+<meta name="description" content="{{meta.description}}">
+<link rel="canonical" href="{{url}}">
+{{alternates}}
+<meta property="og:type" content="website">
+<meta property="og:locale" content="{{_langue.locale}}">
+{{og_locales}}
+<meta property="og:site_name" content="La Cachette Azur">
+<meta property="og:title" content="{{meta.titre_partage}}">
+<meta property="og:description" content="{{meta.description_partage}}">
+<meta property="og:url" content="{{url}}">
+<meta property="og:image" content="https://cachette-azur.fr/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{meta.image_partage}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06384b">
+<link rel="icon" href="{{racine}}img/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="{{racine}}img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="{{racine}}img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Gabarito:wght@600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VacationRental",
+  "name": "La Cachette Azur",
+  "url": {{json:url}},
+  "identifier": "la-cachette-azur",
+  "description": {{json:meta.description_donnees}},
+  "image": [
+    "https://cachette-azur.fr/img/loggia-vue-palmiers-1280.webp",
+    "https://cachette-azur.fr/img/sejour-coin-cuisine-1280.webp",
+    "https://cachette-azur.fr/img/chambre-lit-double-1280.webp",
+    "https://cachette-azur.fr/img/cuisine-equipee-1280.webp",
+    "https://cachette-azur.fr/img/lits-superposes-1280.webp",
+    "https://cachette-azur.fr/img/loggia-table-exterieure-1280.webp",
+    "https://cachette-azur.fr/img/salle-de-bain-baignoire-1280.webp",
+    "https://cachette-azur.fr/img/sejour-climatise-loggia-1280.webp"
+  ],
+  "address": {"@type": "PostalAddress", "streetAddress": "26 avenue Georges Clemenceau", "postalCode": "83120", "addressLocality": "Sainte-Maxime", "addressCountry": "FR"},
+  "geo": {"@type": "GeoCoordinates", "latitude": 43.30968, "longitude": 6.63624},
+  "containsPlace": {
+    "@type": "Accommodation", "additionalType": "EntirePlace",
+    "occupancy": {"@type": "QuantitativeValue", "value": 4},
+    "floorSize": {"@type": "QuantitativeValue", "value": 27, "unitCode": "MTK"},
+    "numberOfBedrooms": 1, "numberOfBathroomsTotal": 1,
+    "bed": [{"@type": "BedDetails", "numberOfBeds": 1, "typeOfBed": "Double"}, {"@type": "BedDetails", "numberOfBeds": 2, "typeOfBed": "Single"}],
+    "amenityFeature": [
+      {"@type": "LocationFeatureSpecification", "name": "ac", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "balcony", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "kitchen", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "tv", "value": true}
+    ]
+  }
+}
+</script>
+<link rel="stylesheet" href="{{racine}}css/style.css">
+<script src="{{racine}}js/main.js" defer></script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 48 48"><path fill="#ffa21f" d="M4 27C2 12 13 4 23 4c9 0 15 5 17 11-5-3-12-1-12 5 0 5 5 7 10 7-3 3-7 3-10 1-3 2-7 2-10 0-4 2-9 2-14-1z"/><path fill="none" stroke="#ffa21f" stroke-width="3.4" stroke-linecap="round" d="M5 35c4 3 7 3 10 0 4 3 7 3 10 0 4 3 7 3 10 0 3 2 5 2 8 1M11 43c3 2 6 2 9 0 3 2 6 2 9 0 3 2 5 2 8 0"/></symbol>
+</svg>
+
+<header class="top"><div class="in">
+  <a class="brand" href="#accueil"><svg aria-hidden="true"><use href="#logo"/></svg>La Cachette Azur</a>
+  <nav aria-label="{{menu.libelle}}">
+    <a href="#appartement">{{menu.appartement}}</a><a href="#photos">{{menu.photos}}</a><a href="#equipements">{{menu.equipements}}</a><a href="#quartier">{{menu.quartier}}</a><a href="#questions">{{menu.questions}}</a>
+  </nav>
+{{selecteur}}
+  <a class="btn" href="#reserver">{{menu.reserver}}</a>
+</div></header>
+
+<main>
+<div class="screen" id="accueil">
+<section class="hero">
+  <picture>
+    <img src="{{racine}}img/baie-sainte-maxime-1920.webp" srcset="{{racine}}img/baie-sainte-maxime-960.webp 960w, {{racine}}img/baie-sainte-maxime-1920.webp 1920w" sizes="100vw" width="1920" height="850" fetchpriority="high" alt="{{accueil.photo}}">
+  </picture>
+  <div class="in">
+    <h1>{{accueil.titre}}</h1>
+    <div>
+      <p>{{accueil.texte}}</p>
+      <a class="btn" href="#reserver">{{bouton_tarifs}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="{{essentiel.libelle}}"><div class="in"><dl>
+  <div><dt>{{essentiel.personnes_detail}}</dt><dd>{{essentiel.personnes}}</dd></div>
+  <div><dt>{{essentiel.surface_detail}}</dt><dd>27 m²</dd></div>
+  <div><dt>{{essentiel.plage_detail}}</dt><dd>300 m</dd></div>
+  <div><dt>{{essentiel.garage_detail}}</dt><dd>{{essentiel.garage}}</dd></div>
+  <div><dt>{{essentiel.etage_detail}}</dt><dd>{{essentiel.etage}}</dd></div>
+</dl></div></section>
+</div>
+
+<section id="appartement"><div class="in home">
+  <div>
+    <h2>{{appartement.titre}}</h2>
+    <p>{{appartement.texte}}</p>
+    <ul class="beds">
+      <li><b>{{appartement.chambre}}</b><span>{{appartement.chambre_detail}}</span></li>
+      <li><b>{{appartement.coin_nuit}}</b><span>{{appartement.coin_nuit_detail}}</span></li>
+      <li><b>{{appartement.sejour}}</b><span>{{appartement.sejour_detail}}</span></li>
+      <li><b>{{appartement.salle_de_bain}}</b><span>{{appartement.salle_de_bain_detail}}</span></li>
+    </ul>
+  </div>
+  <figure><img src="{{racine}}img/loggia-vue-palmiers-1280.webp" srcset="{{racine}}img/loggia-vue-palmiers-640.webp 640w, {{racine}}img/loggia-vue-palmiers-1280.webp 1280w" sizes="(max-width:720px) 92vw, 640px" width="1280" height="720" loading="lazy" alt="{{photos.loggia}}"></figure>
+</div></section>
+
+<section class="photos" id="photos"><div class="in">
+  <h2>{{photos.titre}}</h2>
+  <div class="grid" id="galerie">
+    <a href="{{racine}}img/sejour-climatise-loggia-1280.webp"><img src="{{racine}}img/sejour-climatise-loggia-640.webp" srcset="{{racine}}img/sejour-climatise-loggia-640.webp 640w, {{racine}}img/sejour-climatise-loggia-1280.webp 1280w" sizes="(max-width: 720px) 92vw, 620px" width="1280" height="720" loading="lazy" alt="{{photos.sejour_loggia}}"><span>{{photos.sejour_loggia_court}}</span></a>
+    <a href="{{racine}}img/sejour-coin-cuisine-1280.webp"><img src="{{racine}}img/sejour-coin-cuisine-640.webp" srcset="{{racine}}img/sejour-coin-cuisine-640.webp 640w, {{racine}}img/sejour-coin-cuisine-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="{{photos.sejour}}"><span>{{photos.sejour_court}}</span></a>
+    <a href="{{racine}}img/chambre-lit-double-1280.webp"><img src="{{racine}}img/chambre-lit-double-640.webp" srcset="{{racine}}img/chambre-lit-double-640.webp 640w, {{racine}}img/chambre-lit-double-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="{{photos.chambre}}"><span>{{photos.chambre_court}}</span></a>
+    <a href="{{racine}}img/cuisine-equipee-1280.webp"><img src="{{racine}}img/cuisine-equipee-640.webp" srcset="{{racine}}img/cuisine-equipee-640.webp 640w, {{racine}}img/cuisine-equipee-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="{{photos.cuisine}}"><span>{{photos.cuisine_court}}</span></a>
+    <a href="{{racine}}img/lits-superposes-1280.webp"><img src="{{racine}}img/lits-superposes-640.webp" srcset="{{racine}}img/lits-superposes-640.webp 640w, {{racine}}img/lits-superposes-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="{{photos.coin_nuit}}"><span>{{photos.coin_nuit_court}}</span></a>
+    <a href="{{racine}}img/loggia-table-exterieure-1280.webp"><img src="{{racine}}img/loggia-table-exterieure-640.webp" srcset="{{racine}}img/loggia-table-exterieure-640.webp 640w, {{racine}}img/loggia-table-exterieure-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="{{photos.repas_exterieur}}"><span>{{photos.repas_exterieur_court}}</span></a>
+    <a href="{{racine}}img/salle-de-bain-baignoire-1280.webp"><img src="{{racine}}img/salle-de-bain-baignoire-640.webp" srcset="{{racine}}img/salle-de-bain-baignoire-640.webp 640w, {{racine}}img/salle-de-bain-baignoire-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="{{photos.salle_de_bain}}"><span>{{photos.salle_de_bain_court}}</span></a>
+    <a href="{{racine}}img/loggia-vue-palmiers-1280.webp"><img src="{{racine}}img/loggia-vue-palmiers-640.webp" srcset="{{racine}}img/loggia-vue-palmiers-640.webp 640w, {{racine}}img/loggia-vue-palmiers-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="{{photos.loggia}}"><span>{{photos.loggia_court}}</span></a>
+  </div>
+</div></section>
+
+<section class="kit" id="equipements"><div class="in">
+  <h2>{{equipements.titre}}</h2>
+  <ul class="icons">
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v26M4.7 9.5l22.6 13M27.3 9.5 4.7 22.5M12 5l4 4 4-4M12 27l4-4 4 4M4 15l5.500-1.500L8 8M28 17l-5.500 1.500L24 24M28 15l-5.500-1.500L24 8M4 17l5.500 1.500L8 24"/></svg>{{equipements.climatisation}}</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 13h20v9a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5zM2 16h4M26 16h4M4 13h24M16 13V9M13 9h6"/></svg>{{equipements.cuisine}}</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="24" rx="2.500"/><path d="M5 10h22M9 7h4M22 7h1"/><circle cx="16" cy="19" r="5.500"/><circle cx="16" cy="19" r="2"/></svg>{{equipements.lave_vaisselle}}</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="24" rx="2.500"/><path d="M9 8h2M21 8h2M10.500 19c2-2 3.500 2 5.500 0s3.500-2 5.500 0"/><circle cx="16" cy="18" r="6.500"/></svg>{{equipements.lave_linge}}</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="17" rx="2.500"/><path d="M11 28h10M16 23v5"/></svg>{{equipements.television}}</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 28V12L16 4l13 8v16M8 28v-5l2-5h12l2 5v5M8 23h16M11.500 25.500h1M19.500 25.500h1"/></svg>{{equipements.garage}}</li>
+  </ul>
+  <details>
+    <summary>{{equipements.liste_complete}}</summary>
+    <p><b>{{equipements.cuisine_titre}}</b> {{equipements.cuisine_liste}}</p>
+    <p><b>{{equipements.confort_titre}}</b> {{equipements.confort_liste}}</p>
+    <p><b>{{equipements.loggia_titre}}</b> {{equipements.loggia_liste}}</p>
+  </details>
+</div></section>
+
+<section class="town" id="quartier"><div class="in">
+  <div class="head">
+    <h2>{{quartier.titre}}</h2>
+    <p>{{quartier.texte}}</p>
+  </div>
+  <div class="pics">
+    <figure><img src="{{racine}}img/plage-sainte-maxime-1280.webp" srcset="{{racine}}img/plage-sainte-maxime-640.webp 640w, {{racine}}img/plage-sainte-maxime-1280.webp 1080w" sizes="(max-width: 1020px) 46vw, 510px" width="1080" height="720" loading="lazy" alt="{{quartier.plage_photo}}"><figcaption>{{quartier.plage}}</figcaption></figure>
+    <figure><img src="{{racine}}img/tour-carree-sainte-maxime-640.webp" srcset="{{racine}}img/tour-carree-sainte-maxime-640.webp 640w, {{racine}}img/tour-carree-sainte-maxime-1280.webp 1084w" sizes="(max-width: 1020px) 46vw, 400px" width="640" height="425" loading="lazy" alt="{{quartier.centre_photo}}"><figcaption>{{quartier.centre}}</figcaption></figure>
+    <figure><img src="{{racine}}img/restaurant-bord-de-mer-640.webp" srcset="{{racine}}img/restaurant-bord-de-mer-640.webp 640w, {{racine}}img/restaurant-bord-de-mer-1280.webp 1080w" sizes="(max-width: 1020px) 46vw, 400px" width="640" height="427" loading="lazy" alt="{{quartier.restaurants_photo}}"><figcaption>{{quartier.restaurants}}</figcaption></figure>
+    <figure><img src="{{racine}}img/cote-rochers-rouges-pins-640.webp" srcset="{{racine}}img/cote-rochers-rouges-pins-640.webp 640w, {{racine}}img/cote-rochers-rouges-pins-1280.webp 1280w" sizes="(max-width: 1020px) 46vw, 400px" width="640" height="427" loading="lazy" alt="{{quartier.nature_photo}}"><figcaption>{{quartier.nature}}</figcaption></figure>
+  </div>
+  <div class="spot" id="adresse">
+    <div class="addr">
+      <h3>{{adresse.titre}}</h3>
+      <address>26 avenue Georges Clemenceau<br>83120 Sainte-Maxime</address>
+      <ul><li><b>20 m</b>{{adresse.commerces}}</li><li><b>300 m</b>{{adresse.plage}}</li></ul>
+      <a class="btn dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=26+avenue+Georges+Clemenceau+83120+Sainte-Maxime">{{adresse.itineraire}}</a>
+    </div>
+    <div class="map" id="carte">
+      <div class="ask">
+        <button class="btn" id="voir-carte" type="button">{{adresse.afficher_carte}}</button>
+        <p>{{adresse.carte_info}}</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="book" id="reserver"><div class="in">
+  <div>
+    <h2>{{reservation.titre}}</h2>
+    <p>{{reservation.texte}}</p>
+  </div>
+  <a class="btn dark" target="_blank" rel="noopener" href="https://www.elocimmo.com/location-vacances/appartement-t2-4-personnes-climatisation-centre-ville-et-plage-a-pied-garage-sainte-maxime/01L0378.htm">{{bouton_tarifs}}</a>
+</div></section>
+
+<section class="faq" id="questions"><div class="in">
+  <h2>{{questions.titre}}</h2>
+  <div>
+    <details open><summary>{{questions.plage}}</summary><p>{{questions.plage_reponse}}</p></details>
+    <details><summary>{{questions.garage}}</summary><p>{{questions.garage_reponse}}</p></details>
+    <details><summary>{{questions.couchages}}</summary><p>{{questions.couchages_reponse}}</p></details>
+    <details><summary>{{questions.ascenseur}}</summary><p>{{questions.ascenseur_reponse}}</p></details>
+    <details><summary>{{questions.tarifs}}</summary><p>{{questions.tarifs_reponse}}</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <div><a class="brand" href="#accueil"><svg aria-hidden="true"><use href="#logo"/></svg>La Cachette Azur</a><p>Résidence Le Victoria<br>26 avenue Georges Clemenceau<br>83120 Sainte-Maxime</p></div>
+  <div><h2>{{pied.site}}</h2><ul><li><a href="#appartement">{{pied.presentation}}</a></li><li><a href="#photos">{{menu.photos}}</a></li><li><a href="#quartier">{{menu.quartier}}</a></li><li><a href="#questions">{{menu.questions}}</a></li></ul></div>
+  <div><h2>{{pied.appartement}}</h2><ul><li><a href="#reserver">{{pied.tarifs}}</a></li><li><a href="#equipements">{{menu.equipements}}</a></li><li><a href="#adresse">{{pied.adresse}}</a></li></ul></div>
+  <p class="legal"><span>© <span class="annee">2026</span> La Cachette Azur</span><button type="button" id="gerer-cookies">{{cookies.gerer}}</button></p>
+</div></footer>
+
+<div class="stick off" id="barre"><a class="btn" href="#reserver">{{bouton_tarifs}}</a></div>
+
+<dialog id="visionneuse" aria-label="{{galerie.libelle}}">
+  <img alt="" width="1280" height="720">
+  <div><p aria-live="polite"></p><button type="button" id="precedente" aria-label="{{galerie.precedente}}">←</button><button type="button" id="suivante" aria-label="{{galerie.suivante}}">→</button><button type="button" id="fermer">{{galerie.fermer}}</button></div>
+</dialog>
+{{bandeau_cookies}}
+</body>
+</html>

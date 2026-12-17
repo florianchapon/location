@@ -1,322 +1,245 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>La Cachette Azur - Location à Sainte-Maxime</title>
-	<meta property="og:title" content="La Cachette Azur - Location à Sainte-Maxime">
-	<meta property="og:locale" content="fr_FR">
-	<meta name="description" content="Idéalement placé, à moins de 5 minutes de la plage! Imprégnez-vous de l'authenticité provençale et plongez dans un véritable coin de paradis.">
-	<meta property="og:description" content="Idéalement placé, à moins de 5 minutes de la plage! Imprégnez-vous de l'authenticité provençale et plongez dans un véritable coin de paradis.">
-	<meta property="og:site_name" content="La Cachette Azur - Location à Sainte-Maxime">    
-        <link rel="stylesheet" href="css/bootstrap.min.css">
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/fontawesome.min.css">
-        <link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto" rel="stylesheet">
-	<link rel="shortcut icon" href="imgs/favicon.png" type="image/x-icon">
-	<link rel="stylesheet" type="text/css" href="css/ekko-lightbox.css">
-	<link rel="stylesheet" type="text/css" href="css/nivo-lightbox.css">
+<html lang="fr" data-hl="fr" data-carte="Carte : 26 avenue Georges Clemenceau, Sainte-Maxime" data-sur=" sur ">
+<head>
+<meta charset="utf-8">
+<script>
+/* Langue choisie avec le sélecteur, sinon celle du navigateur */
+(function () {
+  var ici = 'fr', pages = {"fr": "./", "en": "en/"};
+  try {
+    if (/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return;
+    var voulue = localStorage.getItem('langue');
+    if (!pages[voulue]) {
+      var prefs = navigator.languages || [navigator.language || ''];
+      voulue = 'en';
+      for (var i = 0; i < prefs.length; i++) {
+        var l = prefs[i].slice(0, 2).toLowerCase();
+        if (pages[l]) { voulue = l; break; }
+      }
+    }
+    if (voulue !== ici) location.replace(pages[voulue] + location.hash);
+  } catch (e) {}
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Location vacances à Sainte-Maxime, à 300 m de la plage</title>
+<meta name="description" content="Appartement climatisé pour 4 personnes au centre de Sainte-Maxime : plage à 300 m à pied, loggia de 8 m², garage privé. Tout se fait à pied.">
+<link rel="canonical" href="https://cachette-azur.fr/">
+<link rel="alternate" hreflang="fr" href="https://cachette-azur.fr/">
+<link rel="alternate" hreflang="en" href="https://cachette-azur.fr/en/">
+<link rel="alternate" hreflang="x-default" href="https://cachette-azur.fr/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:site_name" content="La Cachette Azur">
+<meta property="og:title" content="La Cachette Azur, appartement à 300 m de la plage de Sainte-Maxime">
+<meta property="og:description" content="4 personnes, loggia, climatisation et garage privé, au centre-ville.">
+<meta property="og:url" content="https://cachette-azur.fr/">
+<meta property="og:image" content="https://cachette-azur.fr/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vue aérienne de la baie de Sainte-Maxime">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06384b">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Gabarito:wght@600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VacationRental",
+  "name": "La Cachette Azur",
+  "url": "https://cachette-azur.fr/",
+  "identifier": "la-cachette-azur",
+  "description": "Appartement T2 climatisé pour 4 personnes au centre de Sainte-Maxime, à 300 m de la plage, avec loggia et garage privé.",
+  "image": [
+    "https://cachette-azur.fr/img/loggia-vue-palmiers-1280.webp",
+    "https://cachette-azur.fr/img/sejour-coin-cuisine-1280.webp",
+    "https://cachette-azur.fr/img/chambre-lit-double-1280.webp",
+    "https://cachette-azur.fr/img/cuisine-equipee-1280.webp",
+    "https://cachette-azur.fr/img/lits-superposes-1280.webp",
+    "https://cachette-azur.fr/img/loggia-table-exterieure-1280.webp",
+    "https://cachette-azur.fr/img/salle-de-bain-baignoire-1280.webp",
+    "https://cachette-azur.fr/img/sejour-climatise-loggia-1280.webp"
+  ],
+  "address": {"@type": "PostalAddress", "streetAddress": "26 avenue Georges Clemenceau", "postalCode": "83120", "addressLocality": "Sainte-Maxime", "addressCountry": "FR"},
+  "geo": {"@type": "GeoCoordinates", "latitude": 43.30968, "longitude": 6.63624},
+  "containsPlace": {
+    "@type": "Accommodation", "additionalType": "EntirePlace",
+    "occupancy": {"@type": "QuantitativeValue", "value": 4},
+    "floorSize": {"@type": "QuantitativeValue", "value": 27, "unitCode": "MTK"},
+    "numberOfBedrooms": 1, "numberOfBathroomsTotal": 1,
+    "bed": [{"@type": "BedDetails", "numberOfBeds": 1, "typeOfBed": "Double"}, {"@type": "BedDetails", "numberOfBeds": 2, "typeOfBed": "Single"}],
+    "amenityFeature": [
+      {"@type": "LocationFeatureSpecification", "name": "ac", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "balcony", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "kitchen", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "tv", "value": true}
+    ]
+  }
+}
+</script>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
 
-	<!-- Google tag (gtag.js) -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=G-769XGDJT59"></script>
-	<script>
- 	 window.dataLayer = window.dataLayer || [];
- 	 function gtag(){dataLayer.push(arguments);}
- 	 gtag('js', new Date());
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 48 48"><path fill="#ffa21f" d="M4 27C2 12 13 4 23 4c9 0 15 5 17 11-5-3-12-1-12 5 0 5 5 7 10 7-3 3-7 3-10 1-3 2-7 2-10 0-4 2-9 2-14-1z"/><path fill="none" stroke="#ffa21f" stroke-width="3.4" stroke-linecap="round" d="M5 35c4 3 7 3 10 0 4 3 7 3 10 0 4 3 7 3 10 0 3 2 5 2 8 1M11 43c3 2 6 2 9 0 3 2 6 2 9 0 3 2 5 2 8 0"/></symbol>
+</svg>
 
-  	gtag('config', 'G-769XGDJT59');
-	</script>
-	<!-- Fin Google tag -->
-	<!-- Google Tag Manager -->
-	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-	})(window,document,'script','dataLayer','GTM-NXSDFX3G');</script>
-	<!-- End Google Tag Manager -->
-    </head>
-    <body>
-	<!-- Google Tag Manager (noscript) -->
-	<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NXSDFX3G"
-	height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-	<!-- End Google Tag Manager (noscript) -->
-	    
-        <nav class="navbar navbar-expand-lg navbar-light text-capitalize">
-            <div class="container">
-                <a class="navbar-brand" href="#"><img src="imgs/logo.png" alt="#" style="width:75%" /></a>
-                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#show-menu" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+<header class="top"><div class="in">
+  <a class="brand" href="#accueil"><svg aria-hidden="true"><use href="#logo"/></svg>La Cachette Azur</a>
+  <nav aria-label="Navigation principale">
+    <a href="#appartement">L'appartement</a><a href="#photos">Photos</a><a href="#equipements">Équipements</a><a href="#quartier">Quartier</a><a href="#questions">Questions</a>
+  </nav>
+  <a class="lang" href="en/" hreflang="en" lang="en" data-langue="en" title="English version">EN</a>
+  <a class="btn" href="#reserver">Réserver</a>
+</div></header>
 
-                <div class="collapse navbar-collapse" id="show-menu">
-                    <ul class="navbar-nav mr-auto">
-                        <li class="nav-item active">
-                            <a class="nav-link" href="#home">Accueil <span class="sr-only">(current)</span></a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#about">A propos</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#service">Photos</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#agency">Réservation</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact">Localisation</a>
-                        </li>                        
-                    </ul>
-                </div>
-            </div>
-        </nav>
-        
-        <header id="home">
-            <div class="overlay">
-                <div class="container">
-                    <div>
-                        <h1><span>Sainte-Maxime</span><br>Les pieds dans l'eau !</h1>
-                        <p>Idéalement placé, rendez vous en bord de plage en moins de 5 minutes. Découvrons ensemble votre prochaine destination.</p>
-                        <button class="smoothscroll"><a href="#about" class="text-uppercase">Plus d'informations</a></button>
-                    </div>
-                </div>
-            </div>
-        </header>
-        
-        <div class="about-us" id="about">
-            <div class="small-container">
-                <h2 class="text-center"><span>Sainte-Maxime</span></h2>
-                <p class="text-center">à la découverte de la perle de la Côte d'Azur</p>
-                <div>
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-6 col-12 text-center">
-                                <div class="item">
-                                    <img src="imgs/img2.jpg">
-                                    <h5 class="text-uppercase">Centre-ville</h5>
-                                </div>
-                                <div class="item">
-                                    <img src="imgs/img1.jpg">
-                                    <h5 class="text-uppercase">Plage</h5>
-                                </div>
-                                <div class="item">
-                                    <img src="imgs/img4.jpg">
-                                    <div>
-                                        <h5 class="text-uppercase">Restaurants</h5>
-                                        <!--<p>It is a long established fact that a reader will be distracted by the readable content of a page</p>-->
-                                    </div>
-                                </div>
-                                <div class="item">
-                                    <img src="imgs/img3.jpg">
-                                    <h5 class="text-uppercase">Nature</h5>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 col-12 text-right">
-                                <h4 class="text-uppercase">Pour tous les <span>goûts</span></h4>
-                                <p>Plages de sable fin, eaux cristallines, ruelles pittoresques, saveurs méditerranéennes : tout y est pour une escapade inoubliable. Profitez du climat ensoleillé, imprégnez-vous de l'authenticité provençale et plongez dans un véritable coin de paradis. Sainte-Maxime vous promet une expérience inoubliable sur la Côte d'Azur.</p>
-                                <button class="text-center"><a href="https://www.elocimmo.com/location-vacances/appartement-t2-4-personnes-climatisation-centre-ville-et-plage-a-pied-garage-sainte-maxime/01L0378.htm" target="_blank" class="text-capitalize">Réservation</a></button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="first"></div>
-                <div class="second"></div>
-            </div>
-        </div>
-        
-        <div class="services" id="service">
-	    <div class="container text-center">
-		<h2 class="text-capitalize">Lieu de <span>séjour</span></h2>
-		<p>Découverte de l'appartement en photos</p>
-	    </div>
-		<div class="small-container">
-		<!-- lightbox -->
-		<div class="row justify-content-center">
-			<div class="col-lg-10">
-				<div class="row">
-					<a href="imgs/loggia.jpg" data-toggle="lightbox" data-gallery="gallery" class="col-sm-4">
-						<img src="imgs/loggia.jpg" class="img-fluid">
-					</a>
-					<a href="imgs/loggia2.jpg" data-toggle="lightbox" data-gallery="gallery" class="col-sm-4">
-						<img src="imgs/loggia2.jpg" class="img-fluid">
-					</a>
-					<a href="imgs/chambre.jpg" data-toggle="lightbox" data-gallery="gallery" class="col-sm-4">
-						<img src="imgs/chambre.jpg" class="img-fluid">
-					</a>
-					<a href="imgs/salon.jpg" data-toggle="lightbox" data-gallery="gallery" class="col-sm-4">
-						<img src="imgs/salon.jpg" class="img-fluid">
-					</a>
-					<a href="imgs/salon2.jpg" data-toggle="lightbox" data-gallery="gallery" class="col-sm-4">
-						<img src="imgs/salon2.jpg" class="img-fluid">
-					</a>
-					<a href="imgs/chambre2.jpg" data-toggle="lightbox" data-gallery="gallery" class="col-sm-4">
-						<img src="imgs/chambre2.jpg" class="img-fluid">
-					</a>
-					<a href="imgs/salle-de-bain.jpg" data-toggle="lightbox" data-gallery="gallery" class="col-sm-4">
-						<img src="imgs/salle-de-bain.jpg" class="img-fluid">
-					</a>
-					<a href="imgs/cuisine.jpg" data-toggle="lightbox" data-gallery="gallery" class="col-sm-4">
-						<img src="imgs/cuisine.jpg" class="img-fluid">
-					</a>
-				</div>			
-			</div>
-		</div>
-		<!-- fin lightbox -->
-		</div>
-        </div>
-        
-        <div class="agency" id="agency">
-            <div class="white-overlay">
-                <div style="min-height:450px"></div>
-            </div>
-        </div>
-        
-		
-        <div class="statistics text-capitalize text-center font-weight-bold">           
-			<div class="container">
-				<h2 class="text-center">En quelques chiffres</h2>
-                <div class="row">
-                    <div class="col-lg-4 col-md-6 col-6">
-                        <i class="fas fa-solid fa-home fa-3x"></i>
-                        <h3>T2</h3>
-                        <p>27 m2</p>
-                    </div>	
-                    <div class="col-lg-4 col-md-6 col-6">
-                        <i class="fas fa-solid fa-user fa-3x"></i>
-                        <h3>4</h3>
-                        <p>personnes</p>
-                    </div>	
-                    <div class="col-lg-4 col-md-6 col-6">
-                        <i class="fas fa-solid fa-snowflake fa-3x"></i>
-                        <h3>1</h3>
-                        <p>climatisation</p>
-                    </div>					
-                    <div class="col-lg-4 col-md-6 col-6">
-                        <i class="fas fa-solid fa-bed fa-3x"></i>
-                        <h3>1</h3>
-                        <p>chambres</p>
-                    </div>
-                    <div class="col-lg-4 col-md-6 col-6">
-                        <i class="fa-solid fa-recycle fa-3x"></i>
-                        <h3>1</h3>
-                        <p>lave-vaisselle</p>
-                    </div>			
-                    <div class="col-lg-4 col-md-6 col-6">
-                        <i class="fas fa-solid fa-car fa-3x"></i>
-                        <h3>1</h3>
-                        <p>garage</p>
-                    </div>
+<main>
+<div class="screen" id="accueil">
+<section class="hero">
+  <picture>
+    <img src="img/baie-sainte-maxime-1920.webp" srcset="img/baie-sainte-maxime-960.webp 960w, img/baie-sainte-maxime-1920.webp 1920w" sizes="100vw" width="1920" height="850" fetchpriority="high" alt="Vue aérienne de la baie de Sainte-Maxime, plage et eau turquoise">
+  </picture>
+  <div class="in">
+    <h1>Votre appartement à Sainte‑Maxime, à 300 m de la plage</h1>
+    <div>
+      <p>Un T2 climatisé au centre-ville, avec loggia et garage privé. Posez la voiture, tout se fait à pied.</p>
+      <a class="btn" href="#reserver">Voir tarifs et disponibilités</a>
+    </div>
+  </div>
+</section>
 
-		    <div class="col-lg-12 col-md-12 col-12">
-                        <i class="fas fa-solid fa-sun fa-3x"></i>
-                        <h3>1</h3>
-                        <p>loggia (8 m2)</p>
-                    </div>	
-                </div>
-			 <button class="text-center">
-				<a href="https://www.elocimmo.com/location-vacances/appartement-t2-4-personnes-climatisation-centre-ville-et-plage-a-pied-garage-sainte-maxime/01L0378.htm" target="_blank" class="text-uppercase">Plus d'informations et réservation</a>
-			 </button>	
-            </div>
-        </div>
-        
-        <div class="contact" id="contact">
-            <div class="violet-overlay">
-                <div class="container">
-                    <h2 class="text-center">Localisation</h2>
-                    
-					<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2363.401957653502!2d6.636243571792462!3d43.30967760213124!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12ceb894b95a79f1%3A0xb3ba726a757a16b5!2s26%20Av.%20Georges%20Clemenceau%2C%2083120%20Sainte-Maxime!5e1!3m2!1sfr!2sfr!4v1688159381453!5m2!1sfr!2sfr" width="1000" height="600" style="border:0;width:100%" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-					
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <footer>
-            <!--<div class="container" style="margin:30px auto">
-                <ul>
-                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                    <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
-                    <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
-                </ul>
-                <div class="row">
-					<div class="col-12">
-						<h4 class="text-uppercase">Contactez nous</h4>
-					</div>
-				</div>
-				<div class="row">
-                    <div class="col-lg-3 col-md-6 col-12">
-                        <div class="item">
-                            <p class="address">
-								E Loc Immo<br>
-								34 Avenue Charles de Gaulle<br/>
-								83120 Sainte Maxime<br>
-								<u>Horaires</u>:<br> 
-								9h00 - 12h00 / 14h00 -18h00
-                            </p>
-                        </div>
-                    </div>
-					<div class="col-lg-3 col-md-6 col-12">
-                        <div class="item">
-                            <p class="address">
-								<a href="mailto:elocimmo@gmail.com">elocimmo@gmail.com<a/><br>
-								Tél. +33 (0)4 94 96 53 43<br/>
-								Port: +33 (0)6 34 63 27 21 - Mobile							
-							</p>
-						</div>
-					</div>
-                </div>
-            </div>-->
-            <div class="copyright text-center">
-                <p>Copyright 2023</a></p>
-            </div>
-        </footer>
-        
-        <script src="js/jquery-3.3.1.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script>
-            $(function () {
-                
-                'use strict';
-                
-                var winH = $(window).height();
-                
-                $('header').height(winH);  
-                
-                $('header .container > div').css('top', (winH / 2) - ( $('header .container > div').height() / 2));
-                
-                $('.navbar ul li a.search').on('click', function (e) {
-                    e.preventDefault();
-                });
-                $('.navbar a.search').on('click', function () {
-                    $('.navbar form').fadeToggle();
-                });
-                
-                $('.navbar ul.navbar-nav li a').on('click', function (e) {
-                    
-                    var getAttr = $(this).attr('href');
-                    
-                    e.preventDefault();
-                    $('html').animate({scrollTop: $(getAttr).offset().top}, 1000);
-                });
-				
-				$('.smoothscroll a').on('click', function (e) {
-                    
-                    var getAttr = $(this).attr('href');
-                    
-                    e.preventDefault();
-                    $('html').animate({scrollTop: $(getAttr).offset().top}, 1000);
-                });
-				
-				
-            })
-        </script>
-	<script type="text/javascript" src="js/ekko-lightbox.js"></script>
-	<script>
-	$(document).on('click', '[data-toggle="lightbox"]', function(event) {
-		event.preventDefault();
-		$(this).ekkoLightbox();
-	});
-	</script>					
-    </body>
+<section class="facts" aria-label="L'essentiel"><div class="in"><dl>
+  <div><dt>au maximum</dt><dd>4 personnes</dd></div>
+  <div><dt>et 8 m² de loggia</dt><dd>27 m²</dd></div>
+  <div><dt>de la plage, à pied</dt><dd>300 m</dd></div>
+  <div><dt>privé, en sous-sol</dt><dd>Garage</dd></div>
+  <div><dt>avec ascenseur</dt><dd>1er étage</dd></div>
+</dl></div></section>
+</div>
+
+<section id="appartement"><div class="in home">
+  <div>
+    <h2>Un pied‑à‑terre lumineux, en plein centre</h2>
+    <p>Au 1er étage avec ascenseur, l'appartement s'ouvre sur une loggia orientée sud-ouest : on y prend le petit-déjeuner face aux palmiers et l'apéritif au soleil couchant.</p>
+    <ul class="beds">
+      <li><b>Chambre cabine</b><span>1 lit double, 140 cm</span></li>
+      <li><b>Coin nuit</b><span>2 lits superposés, 90 cm</span></li>
+      <li><b>Séjour climatisé</b><span>canapé, table, télévision</span></li>
+      <li><b>Salle de bain</b><span>baignoire, WC séparés</span></li>
+    </ul>
+  </div>
+  <figure><img src="img/loggia-vue-palmiers-1280.webp" srcset="img/loggia-vue-palmiers-640.webp 640w, img/loggia-vue-palmiers-1280.webp 1280w" sizes="(max-width:720px) 92vw, 640px" width="1280" height="720" loading="lazy" alt="Loggia de l'appartement avec vue sur les palmiers et les toits de Sainte-Maxime"></figure>
+</div></section>
+
+<section class="photos" id="photos"><div class="in">
+  <h2>Visitez l'appartement</h2>
+  <div class="grid" id="galerie">
+    <a href="img/sejour-climatise-loggia-1280.webp"><img src="img/sejour-climatise-loggia-640.webp" srcset="img/sejour-climatise-loggia-640.webp 640w, img/sejour-climatise-loggia-1280.webp 1280w" sizes="(max-width: 720px) 92vw, 620px" width="1280" height="720" loading="lazy" alt="Séjour climatisé ouvert sur la loggia"><span>Séjour et loggia</span></a>
+    <a href="img/sejour-coin-cuisine-1280.webp"><img src="img/sejour-coin-cuisine-640.webp" srcset="img/sejour-coin-cuisine-640.webp 640w, img/sejour-coin-cuisine-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="Séjour avec canapé, table à manger et coin cuisine"><span>Séjour</span></a>
+    <a href="img/chambre-lit-double-1280.webp"><img src="img/chambre-lit-double-640.webp" srcset="img/chambre-lit-double-640.webp 640w, img/chambre-lit-double-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="Chambre cabine avec lit double de 140 cm"><span>Chambre</span></a>
+    <a href="img/cuisine-equipee-1280.webp"><img src="img/cuisine-equipee-640.webp" srcset="img/cuisine-equipee-640.webp 640w, img/cuisine-equipee-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="Cuisine équipée avec évier, plaque de cuisson et lave-linge"><span>Cuisine</span></a>
+    <a href="img/lits-superposes-1280.webp"><img src="img/lits-superposes-640.webp" srcset="img/lits-superposes-640.webp 640w, img/lits-superposes-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="Coin nuit avec lits superposés et placard"><span>Coin nuit</span></a>
+    <a href="img/loggia-table-exterieure-1280.webp"><img src="img/loggia-table-exterieure-640.webp" srcset="img/loggia-table-exterieure-640.webp 640w, img/loggia-table-exterieure-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="Table et chaises sur la loggia, devant la baie vitrée du séjour"><span>Coin repas extérieur</span></a>
+    <a href="img/salle-de-bain-baignoire-1280.webp"><img src="img/salle-de-bain-baignoire-640.webp" srcset="img/salle-de-bain-baignoire-640.webp 640w, img/salle-de-bain-baignoire-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="Salle de bain avec baignoire et miroir"><span>Salle de bain</span></a>
+    <a href="img/loggia-vue-palmiers-1280.webp"><img src="img/loggia-vue-palmiers-640.webp" srcset="img/loggia-vue-palmiers-640.webp 640w, img/loggia-vue-palmiers-1280.webp 1280w" sizes="(max-width: 720px) 46vw, 300px" width="1280" height="720" loading="lazy" alt="Loggia de l'appartement avec vue sur les palmiers et les toits de Sainte-Maxime"><span>Loggia</span></a>
+  </div>
+</div></section>
+
+<section class="kit" id="equipements"><div class="in">
+  <h2>Tout est déjà sur place</h2>
+  <ul class="icons">
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3v26M4.7 9.5l22.6 13M27.3 9.5 4.7 22.5M12 5l4 4 4-4M12 27l4-4 4 4M4 15l5.500-1.500L8 8M28 17l-5.500 1.500L24 24M28 15l-5.500-1.500L24 8M4 17l5.500 1.500L8 24"/></svg>Climatisation</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 13h20v9a5 5 0 0 1-5 5H11a5 5 0 0 1-5-5zM2 16h4M26 16h4M4 13h24M16 13V9M13 9h6"/></svg>Cuisine équipée</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="24" rx="2.500"/><path d="M5 10h22M9 7h4M22 7h1"/><circle cx="16" cy="19" r="5.500"/><circle cx="16" cy="19" r="2"/></svg>Lave-vaisselle</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="5" y="4" width="22" height="24" rx="2.500"/><path d="M9 8h2M21 8h2M10.500 19c2-2 3.500 2 5.500 0s3.500-2 5.500 0"/><circle cx="16" cy="18" r="6.500"/></svg>Lave-linge</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="17" rx="2.500"/><path d="M11 28h10M16 23v5"/></svg>Télévision</li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 28V12L16 4l13 8v16M8 28v-5l2-5h12l2 5v5M8 23h16M11.500 25.500h1M19.500 25.500h1"/></svg>Garage privé</li>
+  </ul>
+  <details>
+    <summary>Voir la liste complète</summary>
+    <p><b>Cuisine :</b> plaque 2 feux, four, micro-ondes, réfrigérateur, cafetière et grille-pain.</p>
+    <p><b>Confort :</b> chauffage, fer à repasser et sèche-cheveux.</p>
+    <p><b>Loggia :</b> table, chaises et store banne.</p>
+  </details>
+</div></section>
+
+<section class="town" id="quartier"><div class="in">
+  <div class="head">
+    <h2>Sainte‑Maxime à pied, du centre à la mer</h2>
+    <p>Face au golfe de Saint-Tropez, la ville garde son vieux centre, ses terrasses et ses plages de sable. Les commerces commencent au pied de l'immeuble.</p>
+  </div>
+  <div class="pics">
+    <figure><img src="img/plage-sainte-maxime-1280.webp" srcset="img/plage-sainte-maxime-640.webp 640w, img/plage-sainte-maxime-1280.webp 1080w" sizes="(max-width: 1020px) 46vw, 510px" width="1080" height="720" loading="lazy" alt="Plage de sable de Sainte-Maxime et port en arrière-plan"><figcaption>La plage</figcaption></figure>
+    <figure><img src="img/tour-carree-sainte-maxime-640.webp" srcset="img/tour-carree-sainte-maxime-640.webp 640w, img/tour-carree-sainte-maxime-1280.webp 1084w" sizes="(max-width: 1020px) 46vw, 400px" width="640" height="425" loading="lazy" alt="La Tour Carrée et le clocher au centre de Sainte-Maxime"><figcaption>Le centre-ville</figcaption></figure>
+    <figure><img src="img/restaurant-bord-de-mer-640.webp" srcset="img/restaurant-bord-de-mer-640.webp 640w, img/restaurant-bord-de-mer-1280.webp 1080w" sizes="(max-width: 1020px) 46vw, 400px" width="640" height="427" loading="lazy" alt="Terrasse de restaurant en bord de mer"><figcaption>Les restaurants</figcaption></figure>
+    <figure><img src="img/cote-rochers-rouges-pins-640.webp" srcset="img/cote-rochers-rouges-pins-640.webp 640w, img/cote-rochers-rouges-pins-1280.webp 1280w" sizes="(max-width: 1020px) 46vw, 400px" width="640" height="427" loading="lazy" alt="Côte de rochers rouges et de pins au bord de la Méditerranée"><figcaption>La nature</figcaption></figure>
+  </div>
+  <div class="spot" id="adresse">
+    <div class="addr">
+      <h3>L'adresse</h3>
+      <address>26 avenue Georges Clemenceau<br>83120 Sainte-Maxime</address>
+      <ul><li><b>20 m</b>Commerces et centre-ville</li><li><b>300 m</b>Plage</li></ul>
+      <a class="btn dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=26+avenue+Georges+Clemenceau+83120+Sainte-Maxime">Itinéraire Google Maps</a>
+    </div>
+    <div class="map" id="carte">
+      <div class="ask">
+        <button class="btn" id="voir-carte" type="button">Afficher la carte</button>
+        <p>La carte est fournie par Google Maps, qui peut déposer des cookies.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="book" id="reserver"><div class="in">
+  <div>
+    <h2>Choisissez vos dates</h2>
+    <p>Le calendrier, les tarifs et les conditions à jour sont sur la page de réservation, qui s'ouvre dans un nouvel onglet.</p>
+  </div>
+  <a class="btn dark" target="_blank" rel="noopener" href="https://www.elocimmo.com/location-vacances/appartement-t2-4-personnes-climatisation-centre-ville-et-plage-a-pied-garage-sainte-maxime/01L0378.htm">Voir tarifs et disponibilités</a>
+</div></section>
+
+<section class="faq" id="questions"><div class="in">
+  <h2>Avant de partir</h2>
+  <div>
+    <details open><summary>La plage est-elle accessible à pied ?</summary><p>Oui, la plage est à 300 m, soit moins de 5 minutes de marche. Les commerces et le centre-ville sont au pied de l'immeuble.</p></details>
+    <details><summary>Ma voiture entre-t-elle dans le garage ?</summary><p>Le garage souterrain fait 1,78 m de haut et 5 m de profondeur, avec une entrée de 2,20 m de large. Vérifiez la hauteur si vous avez un SUV ou un coffre de toit.</p></details>
+    <details><summary>Comment sont répartis les couchages ?</summary><p>Un lit double de 140 cm dans la chambre cabine et deux lits superposés de 90 cm dans le coin nuit, soit 4 personnes au maximum.</p></details>
+    <details><summary>Y a-t-il un ascenseur ?</summary><p>Oui. L'appartement est au 1er étage, desservi par un ascenseur.</p></details>
+    <details><summary>Où trouver les tarifs et les conditions ?</summary><p>Sur la page de réservation, toujours à jour. Le bouton « Voir tarifs et disponibilités » y mène directement.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="in">
+  <div><a class="brand" href="#accueil"><svg aria-hidden="true"><use href="#logo"/></svg>La Cachette Azur</a><p>Résidence Le Victoria<br>26 avenue Georges Clemenceau<br>83120 Sainte-Maxime</p></div>
+  <div><h2>Le site</h2><ul><li><a href="#appartement">Présentation</a></li><li><a href="#photos">Photos</a></li><li><a href="#quartier">Quartier</a></li><li><a href="#questions">Questions</a></li></ul></div>
+  <div><h2>L'appartement</h2><ul><li><a href="#reserver">Tarifs et disponibilités</a></li><li><a href="#equipements">Équipements</a></li><li><a href="#adresse">Adresse et plan</a></li></ul></div>
+  <p class="legal"><span>© <span class="annee">2026</span> La Cachette Azur</span><button type="button" id="gerer-cookies">Gérer les cookies</button></p>
+</div></footer>
+
+<div class="stick off" id="barre"><a class="btn" href="#reserver">Voir tarifs et disponibilités</a></div>
+
+<dialog id="visionneuse" aria-label="Photo agrandie">
+  <img alt="" width="1280" height="720">
+  <div><p aria-live="polite"></p><button type="button" id="precedente" aria-label="Photo précédente">←</button><button type="button" id="suivante" aria-label="Photo suivante">→</button><button type="button" id="fermer">Fermer</button></div>
+</dialog>
+<aside class="cookies" id="cookies" aria-label="Choix des cookies" hidden>
+  <h2>Cookies</h2>
+  <div class="info">
+    <p>Avec votre accord, ce site utilise Google Analytics pour mesurer ses visites et affiche une carte Google Maps.</p>
+    <details>
+      <summary>En savoir plus</summary>
+      <p>Si vous refusez, Google Analytics et Google Tag Manager ne sont pas chargés, et la carte ne s'affiche que si vous cliquez dessus. Aucun cookie publicitaire n'est autorisé. Votre choix est gardé 6 mois dans votre navigateur et se modifie avec « Gérer les cookies », en bas de page. <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">Règles de confidentialité de Google</a></p>
+    </details>
+  </div>
+  <div class="choix"><button type="button" class="btn dark" id="refuser">Refuser</button><button type="button" class="btn dark" id="accepter">Accepter</button></div>
+</aside>
+</body>
 </html>

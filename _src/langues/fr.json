@@ -1,0 +1,158 @@
+{
+  "_langue": {
+    "nom": "Français",
+    "code_bouton": "FR",
+    "titre_bouton": "Version française",
+    "locale": "fr_FR"
+  },
+  "meta": {
+    "titre": "Location vacances à Sainte-Maxime, à 300 m de la plage",
+    "description": "Appartement climatisé pour 4 personnes au centre de Sainte-Maxime : plage à 300 m à pied, loggia de 8 m², garage privé. Tout se fait à pied.",
+    "titre_partage": "La Cachette Azur, appartement à 300 m de la plage de Sainte-Maxime",
+    "description_partage": "4 personnes, loggia, climatisation et garage privé, au centre-ville.",
+    "image_partage": "Vue aérienne de la baie de Sainte-Maxime",
+    "description_donnees": "Appartement T2 climatisé pour 4 personnes au centre de Sainte-Maxime, à 300 m de la plage, avec loggia et garage privé."
+  },
+  "menu": {
+    "libelle": "Navigation principale",
+    "appartement": "L'appartement",
+    "photos": "Photos",
+    "equipements": "Équipements",
+    "quartier": "Quartier",
+    "questions": "Questions",
+    "reserver": "Réserver"
+  },
+  "bouton_tarifs": "Voir tarifs et disponibilités",
+  "accueil": {
+    "photo": "Vue aérienne de la baie de Sainte-Maxime, plage et eau turquoise",
+    "titre": "Votre appartement à Sainte-Maxime, à 300 m de la plage",
+    "texte": "Un T2 climatisé au centre-ville, avec loggia et garage privé. Posez la voiture, tout se fait à pied."
+  },
+  "essentiel": {
+    "libelle": "L'essentiel",
+    "personnes": "4 personnes",
+    "personnes_detail": "au maximum",
+    "surface_detail": "et 8 m² de loggia",
+    "plage_detail": "de la plage, à pied",
+    "garage": "Garage",
+    "garage_detail": "privé, en sous-sol",
+    "etage": "1er étage",
+    "etage_detail": "avec ascenseur"
+  },
+  "appartement": {
+    "titre": "Un pied-à-terre lumineux, en plein centre",
+    "texte": "Au 1er étage avec ascenseur, l'appartement s'ouvre sur une loggia orientée sud-ouest : on y prend le petit-déjeuner face aux palmiers et l'apéritif au soleil couchant.",
+    "chambre": "Chambre cabine",
+    "chambre_detail": "1 lit double, 140 cm",
+    "coin_nuit": "Coin nuit",
+    "coin_nuit_detail": "2 lits superposés, 90 cm",
+    "sejour": "Séjour climatisé",
+    "sejour_detail": "canapé, table, télévision",
+    "salle_de_bain": "Salle de bain",
+    "salle_de_bain_detail": "baignoire, WC séparés"
+  },
+  "photos": {
+    "titre": "Visitez l'appartement",
+    "sejour_loggia": "Séjour climatisé ouvert sur la loggia",
+    "sejour_loggia_court": "Séjour et loggia",
+    "sejour": "Séjour avec canapé, table à manger et coin cuisine",
+    "sejour_court": "Séjour",
+    "chambre": "Chambre cabine avec lit double de 140 cm",
+    "chambre_court": "Chambre",
+    "cuisine": "Cuisine équipée avec évier, plaque de cuisson et lave-linge",
+    "cuisine_court": "Cuisine",
+    "coin_nuit": "Coin nuit avec lits superposés et placard",
+    "coin_nuit_court": "Coin nuit",
+    "repas_exterieur": "Table et chaises sur la loggia, devant la baie vitrée du séjour",
+    "repas_exterieur_court": "Coin repas extérieur",
+    "salle_de_bain": "Salle de bain avec baignoire et miroir",
+    "salle_de_bain_court": "Salle de bain",
+    "loggia": "Loggia de l'appartement avec vue sur les palmiers et les toits de Sainte-Maxime",
+    "loggia_court": "Loggia"
+  },
+  "equipements": {
+    "titre": "Tout est déjà sur place",
+    "climatisation": "Climatisation",
+    "cuisine": "Cuisine équipée",
+    "lave_vaisselle": "Lave-vaisselle",
+    "lave_linge": "Lave-linge",
+    "television": "Télévision",
+    "garage": "Garage privé",
+    "liste_complete": "Voir la liste complète",
+    "cuisine_titre": "Cuisine :",
+    "cuisine_liste": "plaque 2 feux, four, micro-ondes, réfrigérateur, cafetière et grille-pain.",
+    "confort_titre": "Confort :",
+    "confort_liste": "chauffage, fer à repasser et sèche-cheveux.",
+    "loggia_titre": "Loggia :",
+    "loggia_liste": "table, chaises et store banne."
+  },
+  "quartier": {
+    "titre": "Sainte-Maxime à pied, du centre à la mer",
+    "texte": "Face au golfe de Saint-Tropez, la ville garde son vieux centre, ses terrasses et ses plages de sable. Les commerces commencent au pied de l'immeuble.",
+    "plage": "La plage",
+    "plage_photo": "Plage de sable de Sainte-Maxime et port en arrière-plan",
+    "centre": "Le centre-ville",
+    "centre_photo": "La Tour Carrée et le clocher au centre de Sainte-Maxime",
+    "restaurants": "Les restaurants",
+    "restaurants_photo": "Terrasse de restaurant en bord de mer",
+    "nature": "La nature",
+    "nature_photo": "Côte de rochers rouges et de pins au bord de la Méditerranée"
+  },
+  "adresse": {
+    "titre": "L'adresse",
+    "commerces": "Commerces et centre-ville",
+    "plage": "Plage",
+    "itineraire": "Itinéraire Google Maps",
+    "afficher_carte": "Afficher la carte",
+    "carte_info": "La carte est fournie par Google Maps, qui peut déposer des cookies."
+  },
+  "reservation": {
+    "titre": "Choisissez vos dates",
+    "texte": "Le calendrier, les tarifs et les conditions à jour sont sur la page de réservation, qui s'ouvre dans un nouvel onglet."
+  },
+  "questions": {
+    "titre": "Avant de partir",
+    "plage": "La plage est-elle accessible à pied ?",
+    "plage_reponse": "Oui, la plage est à 300 m, soit moins de 5 minutes de marche. Les commerces et le centre-ville sont au pied de l'immeuble.",
+    "garage": "Ma voiture entre-t-elle dans le garage ?",
+    "garage_reponse": "Le garage souterrain fait 1,78 m de haut et 5 m de profondeur, avec une entrée de 2,20 m de large. Vérifiez la hauteur si vous avez un SUV ou un coffre de toit.",
+    "couchages": "Comment sont répartis les couchages ?",
+    "couchages_reponse": "Un lit double de 140 cm dans la chambre cabine et deux lits superposés de 90 cm dans le coin nuit, soit 4 personnes au maximum.",
+    "ascenseur": "Y a-t-il un ascenseur ?",
+    "ascenseur_reponse": "Oui. L'appartement est au 1er étage, desservi par un ascenseur.",
+    "tarifs": "Où trouver les tarifs et les conditions ?",
+    "tarifs_reponse": "Sur la page de réservation, toujours à jour. Le bouton « Voir tarifs et disponibilités » y mène directement."
+  },
+  "pied": {
+    "presentation": "Présentation",
+    "site": "Le site",
+    "appartement": "L'appartement",
+    "tarifs": "Tarifs et disponibilités",
+    "adresse": "Adresse et plan"
+  },
+  "galerie": {
+    "libelle": "Photo agrandie",
+    "precedente": "Photo précédente",
+    "suivante": "Photo suivante",
+    "fermer": "Fermer"
+  },
+  "cookies": {
+    "libelle": "Choix des cookies",
+    "texte": "Avec votre accord, ce site utilise Google Analytics pour mesurer ses visites et affiche une carte Google Maps.",
+    "en_savoir_plus": "En savoir plus",
+    "details": "Si vous refusez, Google Analytics et Google Tag Manager ne sont pas chargés, et la carte ne s'affiche que si vous cliquez dessus. Aucun cookie publicitaire n'est autorisé. Votre choix est gardé 6 mois dans votre navigateur et se modifie avec « Gérer les cookies », en bas de page.",
+    "lien_google": "Règles de confidentialité de Google",
+    "refuser": "Refuser",
+    "accepter": "Accepter",
+    "gerer": "Gérer les cookies"
+  },
+  "script": {
+    "titre_carte": "Carte : 26 avenue Georges Clemenceau, Sainte-Maxime",
+    "sur": " sur "
+  },
+  "page_404": {
+    "titre": "Cette page n'existe pas",
+    "texte": "L'adresse est peut-être erronée, ou la page a été déplacée.",
+    "lien": "Revenir à l'accueil"
+  }
+}
