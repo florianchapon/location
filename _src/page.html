@@ -48,6 +48,7 @@
   ],
   "address": {"@type": "PostalAddress", "streetAddress": "26 avenue Georges Clemenceau", "postalCode": "83120", "addressLocality": "Sainte-Maxime", "addressCountry": "FR"},
   "geo": {"@type": "GeoCoordinates", "latitude": 43.309779, "longitude": 6.637945},
+  "hasMap": "https://www.google.com/maps?cid=11409100002465488129",
   "containsPlace": {
     "@type": "Accommodation", "additionalType": "EntirePlace",
     "occupancy": {"@type": "QuantitativeValue", "value": 4},
@@ -80,11 +81,12 @@
 
 <header class="top"><div class="in">
   <a class="brand" href="#accueil"><svg aria-hidden="true"><use href="#logo"/></svg>La Cachette Azur</a>
-  <nav aria-label="{{menu.libelle}}">
+  <nav id="menu" aria-label="{{menu.libelle}}">
     <a href="#appartement">{{menu.appartement}}</a><a href="#photos">{{menu.photos}}</a><a href="#equipements">{{menu.equipements}}</a><a href="#quartier">{{menu.quartier}}</a><a href="#questions">{{menu.questions}}</a>
   </nav>
 {{selecteur}}
-  <a class="btn" href="#reserver">{{menu.reserver}}</a>
+  <a class="btn" id="reserver-menu" target="_blank" rel="noopener" href="{{url_annonce}}">{{menu.reserver}}</a>
+  <button class="burger" id="burger" type="button" aria-label="{{menu.bouton}}" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ouvrir" d="M3 6h18M3 12h18M3 18h18"/><path class="fermer" d="M5 5l14 14M19 5 5 19"/></svg></button>
 </div></header>
 
 <main>
@@ -97,14 +99,14 @@
     <h1>{{accueil.titre}}</h1>
     <div>
       <p>{{accueil.texte}}</p>
-      <a class="btn" href="#reserver">{{bouton_tarifs}}</a>
+      <a class="btn" id="reserver-accueil" target="_blank" rel="noopener" href="{{url_annonce}}">{{bouton_tarifs}}</a>
     </div>
   </div>
 </section>
 
 <section class="facts" aria-label="{{essentiel.libelle}}"><div class="in"><dl>
   <div><dt>{{essentiel.personnes_detail}}</dt><dd>{{essentiel.personnes}}</dd></div>
-  <div><dt>{{essentiel.surface_detail}}</dt><dd>27 m²</dd></div>
+  <div><dt>{{essentiel.climatisation_detail}}</dt><dd>{{essentiel.climatisation}}</dd></div>
   <div><dt>{{essentiel.plage_detail}}</dt><dd>300 m</dd></div>
   <div><dt>{{essentiel.garage_detail}}</dt><dd>{{essentiel.garage}}</dd></div>
   <div><dt>{{essentiel.etage_detail}}</dt><dd>{{essentiel.etage}}</dd></div>
@@ -170,10 +172,10 @@
   </div>
   <div class="spot" id="adresse">
     <div class="addr">
-      <h3>{{adresse.titre}}</h3>
+      <h3>La Cachette Azur</h3>
       <address>26 avenue Georges Clemenceau<br>83120 Sainte-Maxime</address>
       <ul><li><b>20 m</b>{{adresse.commerces}}</li><li><b>300 m</b>{{adresse.plage}}</li></ul>
-      <a class="btn dark" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=26+avenue+Georges+Clemenceau+83120+Sainte-Maxime">{{adresse.itineraire}}</a>
+      <a class="btn dark" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=La+Cachette+Azur,+26+avenue+Georges+Clemenceau,+83120+Sainte-Maxime&amp;destination_place_id=ChIJLbP0kBa5zhIRAR3dFQFEVZ4">{{adresse.itineraire}}</a>
     </div>
     <div class="map" id="carte">
       <div class="ask">
@@ -189,7 +191,7 @@
     <h2>{{reservation.titre}}</h2>
     <p>{{reservation.texte}}</p>
   </div>
-  <a class="btn dark" target="_blank" rel="noopener" href="https://www.elocimmo.com/location-vacances/appartement-t2-4-personnes-climatisation-centre-ville-et-plage-a-pied-garage-sainte-maxime/01L0378.htm">{{bouton_tarifs}}</a>
+  <a class="btn dark" id="reserver-section" target="_blank" rel="noopener" href="{{url_annonce}}">{{bouton_tarifs}}</a>
 </div></section>
 
 <section class="faq" id="questions"><div class="in">
@@ -199,7 +201,7 @@
     <details><summary>{{questions.garage}}</summary><p>{{questions.garage_reponse}}</p></details>
     <details><summary>{{questions.couchages}}</summary><p>{{questions.couchages_reponse}}</p></details>
     <details><summary>{{questions.ascenseur}}</summary><p>{{questions.ascenseur_reponse}}</p></details>
-    <details><summary>{{questions.tarifs}}</summary><p>{{questions.tarifs_reponse}}</p></details>
+    <details><summary>{{questions.tarifs}}</summary><p>{{lien:questions.tarifs_reponse}}</p></details>
   </div>
 </div></section>
 </main>
@@ -207,11 +209,11 @@
 <footer><div class="in">
   <div><a class="brand" href="#accueil"><svg aria-hidden="true"><use href="#logo"/></svg>La Cachette Azur</a><p>Résidence Le Victoria<br>26 avenue Georges Clemenceau<br>83120 Sainte-Maxime</p></div>
   <div><h2>{{pied.site}}</h2><ul><li><a href="#appartement">{{pied.presentation}}</a></li><li><a href="#photos">{{menu.photos}}</a></li><li><a href="#quartier">{{menu.quartier}}</a></li><li><a href="#questions">{{menu.questions}}</a></li></ul></div>
-  <div><h2>{{pied.appartement}}</h2><ul><li><a href="#reserver">{{pied.tarifs}}</a></li><li><a href="#equipements">{{menu.equipements}}</a></li><li><a href="#adresse">{{pied.adresse}}</a></li></ul></div>
+  <div><h2>{{pied.appartement}}</h2><ul><li><a id="reserver-pied" target="_blank" rel="noopener" href="{{url_annonce}}">{{pied.tarifs}}</a></li><li><a href="#equipements">{{menu.equipements}}</a></li><li><a href="#adresse">{{pied.adresse}}</a></li></ul></div>
   <p class="legal"><span>© <span class="annee">2026</span> La Cachette Azur</span><button type="button" id="gerer-cookies">{{cookies.gerer}}</button></p>
 </div></footer>
 
-<div class="stick off" id="barre"><a class="btn" href="#reserver">{{bouton_tarifs}}</a></div>
+<div class="stick off" id="barre"><a class="btn" id="reserver-barre" target="_blank" rel="noopener" href="{{url_annonce}}">{{bouton_tarifs}}</a></div>
 
 <dialog id="visionneuse" aria-label="{{galerie.libelle}}">
   <img alt="" width="1280" height="720">

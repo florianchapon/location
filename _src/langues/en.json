@@ -15,10 +15,11 @@
   },
   "menu": {
     "libelle": "Main navigation",
+    "bouton": "Menu",
     "appartement": "The flat",
     "photos": "Photos",
     "equipements": "Amenities",
-    "quartier": "Area",
+    "quartier": "Sainte-Maxime",
     "questions": "FAQ",
     "reserver": "Book"
   },
@@ -31,8 +32,9 @@
   "essentiel": {
     "libelle": "Key facts",
     "personnes": "Sleeps 4",
-    "personnes_detail": "maximum",
-    "surface_detail": "plus an 8 m² loggia",
+    "personnes_detail": "27 m² plus an 8 m² loggia",
+    "climatisation": "Air-conditioned",
+    "climatisation_detail": "cool, even in August",
     "plage_detail": "walk to the beach",
     "garage": "Garage",
     "garage_detail": "private, underground",
@@ -99,7 +101,6 @@
     "nature_photo": "Red rocks and pine trees along the Mediterranean coast"
   },
   "adresse": {
-    "titre": "Address",
     "commerces": "Shops and town centre",
     "plage": "Beach",
     "itineraire": "Directions on Google Maps",
@@ -115,13 +116,13 @@
     "plage": "Can I walk to the beach?",
     "plage_reponse": "Yes, the beach is 300 m away, less than a 5-minute walk. The shops and the town centre are right outside the building.",
     "garage": "Will my car fit in the garage?",
-    "garage_reponse": "The underground garage is 1.78 m high and 5 m deep, with a 2.20 m wide entrance. Check the height if you drive an SUV or have a roof box.",
+    "garage_reponse": "The underground garage is 1.78 m high and 5 m deep, with a 2.20 m wide entrance.",
     "couchages": "How are the beds arranged?",
     "couchages_reponse": "A 140 cm double bed in the cabin bedroom and 90 cm bunk beds in the sleeping nook: 4 people at most.",
     "ascenseur": "Is there a lift?",
     "ascenseur_reponse": "Yes. The flat is on the 1st floor, served by a lift.",
     "tarifs": "Where can I find prices and terms?",
-    "tarifs_reponse": "On the booking page, which is always up to date. The “See prices and availability” button takes you straight there."
+    "tarifs_reponse": "Prices and availability are listed on [the agency's page]."
   },
   "pied": {
     "presentation": "The flat",
@@ -147,7 +148,7 @@
     "gerer": "Manage cookies"
   },
   "script": {
-    "titre_carte": "Map: 26 avenue Georges Clemenceau, Sainte-Maxime",
+    "titre_carte": "Map: La Cachette Azur, 26 avenue Georges Clemenceau, Sainte-Maxime",
     "sur": " of "
   },
   "page_404": {

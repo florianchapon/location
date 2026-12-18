@@ -15,10 +15,11 @@
   },
   "menu": {
     "libelle": "Navigation principale",
+    "bouton": "Menu",
     "appartement": "L'appartement",
     "photos": "Photos",
     "equipements": "Équipements",
-    "quartier": "Quartier",
+    "quartier": "Sainte-Maxime",
     "questions": "Questions",
     "reserver": "Réserver"
   },
@@ -31,8 +32,9 @@
   "essentiel": {
     "libelle": "L'essentiel",
     "personnes": "4 personnes",
-    "personnes_detail": "au maximum",
-    "surface_detail": "et 8 m² de loggia",
+    "personnes_detail": "27 m² et 8 m² de loggia",
+    "climatisation": "Climatisé",
+    "climatisation_detail": "au frais, même en août",
     "plage_detail": "de la plage, à pied",
     "garage": "Garage",
     "garage_detail": "privé, en sous-sol",
@@ -99,7 +101,6 @@
     "nature_photo": "Côte de rochers rouges et de pins au bord de la Méditerranée"
   },
   "adresse": {
-    "titre": "L'adresse",
     "commerces": "Commerces et centre-ville",
     "plage": "Plage",
     "itineraire": "Itinéraire Google Maps",
@@ -115,13 +116,13 @@
     "plage": "La plage est-elle accessible à pied ?",
     "plage_reponse": "Oui, la plage est à 300 m, soit moins de 5 minutes de marche. Les commerces et le centre-ville sont au pied de l'immeuble.",
     "garage": "Ma voiture entre-t-elle dans le garage ?",
-    "garage_reponse": "Le garage souterrain fait 1,78 m de haut et 5 m de profondeur, avec une entrée de 2,20 m de large. Vérifiez la hauteur si vous avez un SUV ou un coffre de toit.",
+    "garage_reponse": "Le garage souterrain fait 1,78 m de haut et 5 m de profondeur, avec une entrée de 2,20 m de large.",
     "couchages": "Comment sont répartis les couchages ?",
     "couchages_reponse": "Un lit double de 140 cm dans la chambre cabine et deux lits superposés de 90 cm dans le coin nuit, soit 4 personnes au maximum.",
     "ascenseur": "Y a-t-il un ascenseur ?",
     "ascenseur_reponse": "Oui. L'appartement est au 1er étage, desservi par un ascenseur.",
     "tarifs": "Où trouver les tarifs et les conditions ?",
-    "tarifs_reponse": "Sur la page de réservation, toujours à jour. Le bouton « Voir tarifs et disponibilités » y mène directement."
+    "tarifs_reponse": "Les tarifs et disponibilités sont disponibles sur [la page de l'agence]."
   },
   "pied": {
     "presentation": "Présentation",
@@ -147,7 +148,7 @@
     "gerer": "Gérer les cookies"
   },
   "script": {
-    "titre_carte": "Carte : 26 avenue Georges Clemenceau, Sainte-Maxime",
+    "titre_carte": "Carte : La Cachette Azur, 26 avenue Georges Clemenceau, Sainte-Maxime",
     "sur": " sur "
   },
   "page_404": {

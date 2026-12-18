@@ -5,7 +5,7 @@
   const DUREE_CHOIX = 182 * 24 * 60 * 60 * 1000; // 6 mois
   const ID_ANALYTICS = 'G-769XGDJT59';
   const ID_TAG_MANAGER = 'GTM-NXSDFX3G';
-  const URL_CARTE = 'https://www.google.com/maps?q=26+Avenue+Georges+Clemenceau,+83120+Sainte-Maxime&z=16&output=embed';
+  const URL_CARTE = 'https://www.google.com/maps?cid=11409100002465488129&z=16&output=embed';
 
   const $ = (id) => document.getElementById(id);
   /* Textes traduits, posés sur <html> par _src/build.py à partir de _src/langues/*.json */
@@ -17,9 +17,45 @@
       try {
         localStorage.setItem('langue', lien.dataset.langue);
       } catch (e) { /* stockage indisponible */ }
-      lien.href = lien.getAttribute('href').split('#')[0] + location.hash;
     });
   });
+
+  /* Menu sur téléphone et tablette */
+  const burger = $('burger');
+  const ouvrirMenu = (ouvert) => {
+    if (burger) burger.setAttribute('aria-expanded', ouvert);
+  };
+  if (burger) {
+    burger.addEventListener('click', () => ouvrirMenu(burger.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.top')) ouvrirMenu(false);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || burger.getAttribute('aria-expanded') !== 'true') return;
+      ouvrirMenu(false);
+      burger.focus();
+    });
+  }
+
+  /* Les liens internes défilent sans laisser d'ancre dans l'adresse :
+     actualiser la page ou changer de langue ramène ainsi en haut */
+  document.addEventListener('click', (e) => {
+    const lien = e.target.closest('a[href^="#"]');
+    if (!lien || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const cible = $(lien.getAttribute('href').slice(1));
+    if (!cible) return;
+    e.preventDefault();
+    ouvrirMenu(false);
+    cible.scrollIntoView();
+    cible.tabIndex = -1;
+    cible.focus({ preventScroll: true });
+  });
+  const navigation = performance.getEntriesByType('navigation')[0];
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (navigation && navigation.type === 'reload') {
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }
 
   /* Année du copyright */
   document.querySelectorAll('.annee').forEach((e) => {

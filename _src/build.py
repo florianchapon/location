@@ -19,6 +19,10 @@ SITE = "https://cachette-azur.fr/"
 DEFAUT = "fr"     # langue servie à la racine du site
 SECOURS = "en"    # langue proposée quand le navigateur ne parle aucune langue du site
 
+# Adresse exacte attendue par le déclencheur « click_reservation » de Google Tag Manager :
+# si elle change, la changer aussi dans Tag Manager.
+URL_ANNONCE = "https://www.elocimmo.com/location-vacances/appartement-t2-4-personnes-climatisation-centre-ville-et-plage-a-pied-garage-sainte-maxime/01L0378.htm"
+
 SRC = Path(__file__).resolve().parent
 RACINE = SRC.parent
 NBSP = "\u00a0"
@@ -85,8 +89,11 @@ def remplir(gabarit, valeurs):
             return json.dumps(v, ensure_ascii=False)
         if mode == "brut:":
             return v
-        return html.escape(v, quote=False).replace('"', "&quot;")
-    return re.sub(r"\{\{(json:|brut:)?([\w.]+)\}\}", valeur, gabarit)
+        v = html.escape(v, quote=False).replace('"', "&quot;")
+        if mode == "lien:":  # [texte] devient un lien vers l'annonce
+            v = re.sub(r"\[(.+?)\]", rf'<a id="reserver-questions" target="_blank" rel="noopener" href="{URL_ANNONCE}">\1</a>', v)
+        return v
+    return re.sub(r"\{\{(json:|brut:|lien:)?([\w.]+)\}\}", valeur, gabarit)
 
 
 def detection(ici, langues):
@@ -117,7 +124,7 @@ def faq_donnees(t):
     """Questions fréquentes en données structurées, à partir du bloc « questions » du fichier de langue."""
     q = t["questions"]
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q[k], "acceptedAnswer": {"@type": "Answer", "text": q[k + "_reponse"]}}
+        {"@type": "Question", "name": q[k], "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"[\[\]]", "", q[k + "_reponse"])}}
         for k in q if k + "_reponse" in q]}
     return '<script type="application/ld+json">\n' + json.dumps(faq, ensure_ascii=False, indent=2) + "\n</script>"
 
@@ -128,6 +135,7 @@ def page(code, langues, gabarit, bandeau):
     v = dict(t)
     v["lang"] = code
     v["url"] = SITE + chemin(code)
+    v["url_annonce"] = URL_ANNONCE
     v["racine"] = "" if code == DEFAUT else "../"
     v["alternates"] = "\n".join(
         [f'<link rel="alternate" hreflang="{c}" href="{SITE + chemin(c)}">' for c in langues]
@@ -148,6 +156,7 @@ def page(code, langues, gabarit, bandeau):
 def page_404(langues, gabarit, bandeau):
     v = dict(langues[DEFAUT])
     v["lang"] = DEFAUT
+    v["url_annonce"] = URL_ANNONCE
     v["titres_404"] = " / ".join(dict.fromkeys(t["page_404"]["titre"] for t in langues.values()))
     blocs = []
     for i, (c, t) in enumerate(langues.items()):

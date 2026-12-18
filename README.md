@@ -18,6 +18,12 @@ Le script refuse de générer si une traduction manque. Il crée `index.html` (f
 
 À la première visite, le site ouvre la langue du navigateur si elle existe, sinon l'anglais. Le choix fait avec le sélecteur de langue est mémorisé.
 
+## Suivi des clics de réservation
+
+Tous les boutons de réservation mènent à `URL_ANNONCE` (dans `_src/build.py`). Google Tag Manager envoie l'événement `click_reservation` à Analytics quand un lien mène à cette adresse exacte : si l'annonce change d'adresse, il faut aussi la changer dans le déclencheur de Tag Manager. Chaque bouton a un identifiant `reserver-…` pour savoir lequel a été cliqué.
+
+Dans les traductions, les crochets de `questions.tarifs_reponse` délimitent le texte du lien vers l'annonce.
+
 ## Fichiers
 
 - `_src/page.html` : le gabarit de la page, avec des repères `{{cle}}` remplacés par les traductions
